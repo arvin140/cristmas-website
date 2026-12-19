@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Wonderland 🎄</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Merry Christmas! 🎄</h1>
+
+        <p class="subtitle">
+            Welcome to a magical Christmas night ✨
+        </p>
+
+        <!-- Christmas Tree -->
+        <div id="christmas-tree"></div>
+
+        <!-- Gift Button -->
+        <button onclick="openLetter()">
+            Open Your Gift 🎁
+        </button>
+
+        <!-- Christmas Letter -->
+        <div id="letter" class="letter">
+
+            <h2>Dear Friend ❤️</h2>
+
+            <p>
+                May your Christmas be full of happiness,
+                love and beautiful memories.
+            </p>
+
+            <p>
+                ✨ Merry Christmas! ✨
+            </p>
+
+        </div>
+
+    </main>
+
+    <script>
+        function openLetter() {
+            document.getElementById("letter").classList.toggle("show");
+        }
+    </script>
+
+    <!-- Christmas Tree Animation -->
+    <script src="{{ url_for('static', filename='tree.js') }}"></script>
+
+</body>
+</html>
